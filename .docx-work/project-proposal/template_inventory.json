@@ -1,0 +1,6228 @@
+{
+  "reference": "F:\\Dowload\\PROJECT_PROPOSAL.docx",
+  "sha256": "e0db5497e20f12e8d46d9fdf100c4bccb3943aed350063cb76458d2813b6eb11",
+  "sections": [
+    {
+      "index": 1,
+      "page_width_in": 8.2681,
+      "page_height_in": 11.6931,
+      "top_margin_in": 0.6944,
+      "bottom_margin_in": 0.6944,
+      "left_margin_in": 0.7639,
+      "right_margin_in": 0.7639,
+      "header_distance_in": 0.4917,
+      "footer_distance_in": 0.4917,
+      "start_type": "NEW_PAGE (2)",
+      "different_first_page": false
+    }
+  ],
+  "paragraphs": [
+    {
+      "part": "document",
+      "index": 0,
+      "style": "normal",
+      "text": " PROJECT PROPOSAL",
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": " PROJECT PROPOSAL",
+          "font": null,
+          "size_pt": 17.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 1,
+      "style": "normal",
+      "text": "Hệ thống Quản lý Học tập Trực tuyến",
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": 15.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Hệ thống Quản lý Học tập Trực tuyến",
+          "font": null,
+          "size_pt": 11.0,
+          "bold": null,
+          "italic": true,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 2,
+      "style": "Heading 1",
+      "text": "1. Thông tin chung",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "1. Thông tin chung",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 3,
+      "style": "normal",
+      "text": "Tên đề tài: Hệ thống Quản lý Học tập Trực tuyến",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.5,
+      "first_line_indent_in": -0.25,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Tên đề tài: ",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": true,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "Hệ thống Quản lý Học tập Trực tuyến",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 4,
+      "style": "normal",
+      "text": "Nhóm sinh viên:",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.5,
+      "first_line_indent_in": -0.25,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Nhóm sinh viên:",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": true,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 5,
+      "style": "normal",
+      "text": "Nguyễn Khánh Tiến – 0025768",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 1.0,
+      "first_line_indent_in": -0.25,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Nguyễn Khánh Tiến – 0025768",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 6,
+      "style": "normal",
+      "text": "Nguyễn Anh Tùng – 0027668",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 1.0,
+      "first_line_indent_in": -0.25,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Nguyễn Anh Tùng – 0027668",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 7,
+      "style": "normal",
+      "text": "Kiều Việt Tiến – 0025668",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 1.0,
+      "first_line_indent_in": -0.25,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Kiều Việt Tiến – 0025668",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 8,
+      "style": "normal",
+      "text": "Giảng viên hướng dẫn: Thầy Phạm Hữu Tùng",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.5,
+      "first_line_indent_in": -0.25,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Giảng viên hướng dẫn: ",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": true,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "Thầy",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": " ",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": true,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "Phạm Hữu Tùng",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 9,
+      "style": "Heading 1",
+      "text": "2. Problem Statement (Bài toán)",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "2. Problem Statement (Bài toán)",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 10,
+      "style": "normal",
+      "text": "Vấn đề hiện tại:",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Vấn đề hiện tại:",
+          "font": null,
+          "size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 11,
+      "style": "normal",
+      "text": "Nhu cầu học tập trực tuyến ngày càng tăng, nhưng việc quản lý khóa học, học viên và giao dịch mua bán vẫn thường bị phân tán qua nhiều công cụ riêng lẻ (email, file Excel, nhóm chat), gây khó khăn cho cả giảng viên lẫn người quản trị.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Nhu cầu học tập trực tuyến ngày càng tăng, nhưng việc quản lý khóa học, học viên và giao dịch mua bán vẫn thường bị phân tán qua nhiều công cụ riêng lẻ (email, file Excel, nhóm chat), gây khó khăn cho cả giảng viên lẫn người quản trị.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 12,
+      "style": "normal",
+      "text": "Học viên khó tìm kiếm, so sánh và đánh giá chất lượng khóa học trước khi mua; không có công cụ theo dõi tiến độ học tập tập trung.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Học viên khó tìm kiếm, so sánh và đánh giá chất lượng khóa học trước khi mua; không có công cụ theo dõi tiến độ học tập tập trung.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 13,
+      "style": "normal",
+      "text": "Giảng viên thiếu công cụ để tổ chức nội dung khóa học theo cấu trúc rõ ràng (section/lesson), quản lý học viên và theo dõi doanh thu một cách trực quan.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Giảng viên thiếu công cụ để tổ chức nội dung khóa học theo cấu trúc rõ ràng (section/lesson), quản lý học viên và theo dõi doanh thu một cách trực quan.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 14,
+      "style": "normal",
+      "text": "Việc thanh toán khóa học thủ công tiềm ẩn rủi ro sai sót, thiếu minh bạch và không có cơ chế xác nhận giao dịch tự động.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Việc thanh toán khóa học thủ công tiềm ẩn rủi ro sai sót, thiếu minh bạch và không có cơ chế xác nhận giao dịch tự động.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 15,
+      "style": "normal",
+      "text": "Giải pháp đề xuất:",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Giải pháp đề xuất:",
+          "font": null,
+          "size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 16,
+      "style": "normal",
+      "text": "Xây dựng một nền tảng LMS tập trung, cho phép ba vai trò (Học viên, Giảng viên, Quản trị viên) tương tác trên cùng một hệ thống: khám phá – mua – học khóa học trực tuyến, quản lý nội dung khóa học, thanh toán trực tuyến qua cổng MoMo Sandbox, theo dõi tiến độ học tập tự động và thống kê báo cáo cho từng vai trò.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Xây dựng một nền tảng LMS tập trung, cho phép ba vai trò (Học viên, Giảng viên, Quản trị viên) tương tác trên cùng một hệ thống: khám phá – mua – học khóa học trực tuyến, quản lý nội dung khóa học, thanh toán trực tuyến qua cổng MoMo Sandbox, theo dõi tiến độ học tập tự động và thống kê báo cáo cho từng vai trò.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 17,
+      "style": "Heading 1",
+      "text": "3. Stakeholders",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "3. Stakeholders",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 18,
+      "style": "Heading 1",
+      "text": "4. Mục tiêu hệ thống (Objectives)",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "4. Mục tiêu hệ thống (Objectives)",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 19,
+      "style": "normal",
+      "text": "Xây dựng hệ thống giúp:",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Xây dựng hệ thống giúp:",
+          "font": null,
+          "size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 20,
+      "style": "normal",
+      "text": "Quản lý tài khoản, khóa học, đơn hàng và enrollment tập trung cho cả ba vai trò trong hệ thống.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Quản lý tài khoản, khóa học, đơn hàng và enrollment tập trung cho cả ba vai trò trong hệ thống.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 21,
+      "style": "normal",
+      "text": "Tự động hóa quy trình mua – thanh toán khóa học (qua MoMo Sandbox) và theo dõi tiến độ học tập của học viên.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Tự động hóa quy trình mua – thanh toán khóa học (qua MoMo Sandbox) và theo dõi tiến độ học tập của học viên.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 22,
+      "style": "normal",
+      "text": "Tăng hiệu quả quản lý cho giảng viên (dashboard doanh thu, học viên, đánh giá) và quản trị viên (thống kê toàn hệ thống, kiểm duyệt nội dung).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Tăng hiệu quả quản lý cho giảng viên (dashboard doanh thu, học viên, đánh giá) và quản trị viên (thống kê toàn hệ thống, kiểm duyệt nội dung).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 23,
+      "style": "normal",
+      "text": "",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": 0.0,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 24,
+      "style": "normal",
+      "text": "",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": 0.0,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 25,
+      "style": "Heading 1",
+      "text": "5. Phạm vi hệ thống (Scope)",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "5. Phạm vi hệ thống (Scope)",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 26,
+      "style": "Heading 2",
+      "text": "In-Scope",
+      "alignment": "None",
+      "space_before_pt": 7.5,
+      "space_after_pt": 5.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "In-Scope",
+          "font": null,
+          "size_pt": 12.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 27,
+      "style": "normal",
+      "text": "Đăng ký / đăng nhập / phân quyền theo 3 vai trò (role-based access).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Đăng ký / đăng nhập / phân quyền theo 3 vai trò (role-based access).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 28,
+      "style": "normal",
+      "text": "Khám phá, tìm kiếm, lọc và xem chi tiết khóa học (curriculum, giảng viên, đánh giá).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Khám phá, tìm kiếm, lọc và xem chi tiết khóa học (curriculum, giảng viên, đánh giá).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 29,
+      "style": "normal",
+      "text": "Viết, chỉnh sửa, xóa review và chấm điểm khóa học.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Viết, chỉnh sửa, xóa review và chấm điểm khóa học.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 30,
+      "style": "normal",
+      "text": "Mua khóa học và thanh toán trực tuyến qua MoMo Sandbox, theo dõi lịch sử giao dịch.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Mua khóa học và thanh toán trực tuyến qua MoMo Sandbox, theo dõi lịch sử giao dịch.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 31,
+      "style": "normal",
+      "text": "Học tập trực tuyến: xem video streaming, nội dung bài học, tải PDF, theo dõi tiến độ (Continue Learning).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Học tập trực tuyến: xem video streaming, nội dung bài học, tải PDF, theo dõi tiến độ (Continue Learning).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 32,
+      "style": "normal",
+      "text": "Giảng viên: tạo/chỉnh sửa section, lesson, upload video/PDF, thiết lập giá, submit và publish khóa học.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Giảng viên: tạo/chỉnh sửa section, lesson, upload video/PDF, thiết lập giá, submit và publish khóa học.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 33,
+      "style": "normal",
+      "text": "Dashboard & thống kê doanh thu, học viên, rating/review cho giảng viên và quản trị viên.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Dashboard & thống kê doanh thu, học viên, rating/review cho giảng viên và quản trị viên.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 34,
+      "style": "normal",
+      "text": "Quản trị hệ thống: quản lý người dùng, giảng viên, khóa học, danh mục, đơn hàng, enrollment và review vi phạm.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Quản trị hệ thống: quản lý người dùng, giảng viên, khóa học, danh mục, đơn hàng, enrollment và review vi phạm.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 35,
+      "style": "Heading 2",
+      "text": "Out-of-Scope",
+      "alignment": "None",
+      "space_before_pt": 7.5,
+      "space_after_pt": 5.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Out-of-Scope",
+          "font": null,
+          "size_pt": 12.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 36,
+      "style": "normal",
+      "text": "Thanh toán online thật (chỉ dùng MoMo Sandbox cho mục đích demo/thử nghiệm).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Thanh toán online thật (chỉ dùng MoMo Sandbox cho mục đích demo/thử nghiệm).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 37,
+      "style": "normal",
+      "text": "AI recommendation (gợi ý khóa học bằng AI).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "AI recommendation (gợi ý khóa học bằng AI).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 38,
+      "style": "normal",
+      "text": "Ứng dụng di động (Mobile app) riêng biệt — chỉ đảm bảo responsive trên trình duyệt di động.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Ứng dụng di động (Mobile app) riêng biệt — chỉ đảm bảo responsive trên trình duyệt di động.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 39,
+      "style": "normal",
+      "text": "Live streaming / học trực tiếp (webinar) và chat trực tiếp giữa học viên – giảng viên.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Live streaming / học trực tiếp (webinar) và chat trực tiếp giữa học viên – giảng viên.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 40,
+      "style": "Heading 1",
+      "text": "6. Mô tả hệ thống đề xuất (Solution Overview)",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "6. Mô tả hệ thống đề xuất (Solution Overview)",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 41,
+      "style": "normal",
+      "text": "Hệ thống sẽ:",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Hệ thống sẽ:",
+          "font": null,
+          "size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 42,
+      "style": "normal",
+      "text": "Xây dựng dưới dạng: Web App (Laravel Blade + Livewire).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Xây dựng dưới dạng: Web App (Laravel Blade + Livewire).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 43,
+      "style": "normal",
+      "text": "Cho phép:",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Cho phép:",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 44,
+      "style": "normal",
+      "text": "Học viên: tìm kiếm, mua, học khóa học và đánh giá khóa học.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.5833,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Học viên: tìm kiếm, mua, học khóa học và đánh giá khóa học.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 45,
+      "style": "normal",
+      "text": "Giảng viên: tạo, quản lý nội dung khóa học và theo dõi doanh thu/học viên.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.5833,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Giảng viên: tạo, quản lý nội dung khóa học và theo dõi doanh thu/học viên.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 46,
+      "style": "normal",
+      "text": "Quản trị viên: quản lý toàn bộ người dùng, khóa học, đơn hàng và nội dung hệ thống.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.5833,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Quản trị viên: quản lý toàn bộ người dùng, khóa học, đơn hàng và nội dung hệ thống.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 47,
+      "style": "Heading 1",
+      "text": "7. Kiến trúc dự kiến (Proposed Architecture)",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "7. Kiến trúc dự kiến (Proposed Architecture)",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 48,
+      "style": "normal",
+      "text": "Lựa chọn: Monolithic (Laravel MVC).",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Lựa chọn: Monolithic (Laravel MVC).",
+          "font": null,
+          "size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 49,
+      "style": "normal",
+      "text": "Mô tả: Kiến trúc phân lớp trên nền Laravel MVC kết hợp Livewire cho các thành phần giao diện tương tác (real-time UI không cần viết JS thủ công):",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Mô tả: Kiến trúc phân lớp trên nền Laravel MVC kết hợp Livewire cho các thành phần giao diện tương tác (real-time UI không cần viết JS thủ công):",
+          "font": null,
+          "size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 50,
+      "style": "normal",
+      "text": "Controller: tiếp nhận request, điều phối luồng xử lý.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Controller: tiếp nhận request, điều phối luồng xử lý.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 51,
+      "style": "normal",
+      "text": "Service: xử lý nghiệp vụ (business logic) — ví dụ xử lý thanh toán MoMo, tính tiến độ học tập.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Service: xử lý nghiệp vụ (business logic) — ví dụ xử lý thanh toán MoMo, tính tiến độ học tập.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 52,
+      "style": "normal",
+      "text": "Model / Eloquent ORM: thao tác dữ liệu với MySQL.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Model / Eloquent ORM: thao tác dữ liệu với MySQL.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 53,
+      "style": "normal",
+      "text": "Blade View + Livewire Component: hiển thị giao diện, cập nhật dữ liệu theo thời gian thực.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Blade View + Livewire Component: hiển thị giao diện, cập nhật dữ liệu theo thời gian thực.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 54,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 55,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 56,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 57,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 58,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 59,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 60,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 61,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 62,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 63,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 3.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 64,
+      "style": "Heading 1",
+      "text": "8. Công nghệ dự kiến (Tech Stack)",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "8. Công nghệ dự kiến (Tech Stack)",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 65,
+      "style": "Heading 1",
+      "text": "9. Danh sách chức năng chính (Core Features)",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "9. Danh sách chức năng chính (Core Features)",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 66,
+      "style": "normal",
+      "text": "Đăng ký / đăng nhập / đổi & quên mật khẩu / cập nhật hồ sơ và avatar.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Đăng ký / đăng nhập / đổi & quên mật khẩu / cập nhật hồ sơ và avatar.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 67,
+      "style": "normal",
+      "text": "Khám phá, tìm kiếm, lọc và xem chi tiết khóa học (curriculum, giảng viên phụ trách).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Khám phá, tìm kiếm, lọc và xem chi tiết khóa học (curriculum, giảng viên phụ trách).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 68,
+      "style": "normal",
+      "text": "Viết / chỉnh sửa / xóa review và chấm điểm (rating) khóa học.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Viết / chỉnh sửa / xóa review và chấm điểm (rating) khóa học.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 69,
+      "style": "normal",
+      "text": "Mua khóa học, thanh toán qua MoMo Sandbox, theo dõi trạng thái & lịch sử đơn hàng.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Mua khóa học, thanh toán qua MoMo Sandbox, theo dõi trạng thái & lịch sử đơn hàng.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 70,
+      "style": "normal",
+      "text": "Học trực tuyến: xem video (streaming), nội dung bài học, tải PDF, đánh dấu hoàn thành, theo dõi % tiến độ, Continue Learning.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Học trực tuyến: xem video (streaming), nội dung bài học, tải PDF, đánh dấu hoàn thành, theo dõi % tiến độ, Continue Learning.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 71,
+      "style": "normal",
+      "text": "Giảng viên: quản lý khóa học, section, lesson (tạo/sửa/xóa/sắp xếp), upload media, submit & publish khóa học.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Giảng viên: quản lý khóa học, section, lesson (tạo/sửa/xóa/sắp xếp), upload media, submit & publish khóa học.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 72,
+      "style": "normal",
+      "text": "Giảng viên: dashboard thống kê học viên, rating/review, doanh thu theo khóa học.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Giảng viên: dashboard thống kê học viên, rating/review, doanh thu theo khóa học.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 73,
+      "style": "normal",
+      "text": "Quản trị viên: dashboard thống kê toàn hệ thống (user, course, order, revenue, enrollment, review).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Quản trị viên: dashboard thống kê toàn hệ thống (user, course, order, revenue, enrollment, review).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 74,
+      "style": "normal",
+      "text": "Quản trị viên: quản lý user/instructor (khóa/mở khóa/xóa/đổi role), quản lý course/category (duyệt/từ chối/publish/unpublish), quản lý order/enrollment, xử lý review vi phạm.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Quản trị viên: quản lý user/instructor (khóa/mở khóa/xóa/đổi role), quản lý course/category (duyệt/từ chối/publish/unpublish), quản lý order/enrollment, xử lý review vi phạm.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 75,
+      "style": "Heading 1",
+      "text": "10. Kế hoạch phát triển (16 tuần)",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "10. Kế hoạch phát triển (16 tuần)",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 76,
+      "style": "normal",
+      "text": "Kế hoạch được tổ chức theo 8 Epic (nhóm chức năng), chia đều xuyên suốt các sprint.",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Kế hoạch được tổ chức theo 8 Epic (nhóm chức năng), chia đều xuyên suốt các sprint.",
+          "font": null,
+          "size_pt": 11.0,
+          "bold": null,
+          "italic": true,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 77,
+      "style": "Heading 1",
+      "text": "11. Kết quả dự kiến",
+      "alignment": "None",
+      "space_before_pt": 15.0,
+      "space_after_pt": 7.5,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "11. Kết quả dự kiến",
+          "font": null,
+          "size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "underline": "None",
+          "color": "1F4E78"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 78,
+      "style": "normal",
+      "text": "Hệ thống chạy được:",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Hệ thống chạy được:",
+          "font": null,
+          "size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 79,
+      "style": "normal",
+      "text": "Web App LMS hoàn chỉnh với 3 vai trò (Học viên/Giảng viên/Quản trị viên), CRUD đầy đủ cho các module chính (User, Course, Section, Lesson, Order, Review).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Web App LMS hoàn chỉnh với 3 vai trò (Học viên/Giảng viên/Quản trị viên), CRUD đầy đủ cho các module chính (User, Course, Section, Lesson, Order, Review).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 80,
+      "style": "normal",
+      "text": "Tích hợp thanh toán MoMo Sandbox hoạt động end-to-end, lưu trữ media qua AWS S3, triển khai tự động qua CI/CD lên Railway.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Tích hợp thanh toán MoMo Sandbox hoạt động end-to-end, lưu trữ media qua AWS S3, triển khai tự động qua CI/CD lên Railway.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 81,
+      "style": "normal",
+      "text": "Có:",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": [
+        {
+          "text": "Có:",
+          "font": null,
+          "size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 82,
+      "style": "normal",
+      "text": "Sơ đồ UML (Use Case, Class Diagram, ERD) và tài liệu đặc tả yêu cầu (107 chức năng, 7 yêu cầu phi chức năng).",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Sơ đồ UML (Use Case, Class Diagram, ERD) và tài liệu đặc tả yêu cầu (107 chức năng, 7 yêu cầu phi chức năng).",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 83,
+      "style": "normal",
+      "text": "Mã nguồn quản lý trên GitHub theo chuẩn Laravel MVC.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Mã nguồn quản lý trên GitHub theo chuẩn Laravel MVC.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "document",
+      "index": 84,
+      "style": "normal",
+      "text": "Bản demo hệ thống chạy trên môi trường triển khai thực tế.",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 3.0,
+      "line_spacing": "1.0",
+      "left_indent_in": 0.2917,
+      "first_line_indent_in": -0.1806,
+      "keep_with_next": false,
+      "page_break_before": false,
+      "runs": [
+        {
+          "text": "Bản demo hệ thống chạy trên môi trường triển khai thực tế.",
+          "font": "Times New Roman",
+          "size_pt": 11.0,
+          "bold": false,
+          "italic": false,
+          "underline": "False",
+          "color": "000000"
+        },
+        {
+          "text": "",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "underline": "None",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "index": 0,
+      "style": null,
+      "rows": 4,
+      "cols": 3,
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "text": "Actor",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[0,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Actor",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Actor",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": true,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "FFFFFF"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "text": "Mô tả",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[0,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Mô tả",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Mô tả",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": true,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "FFFFFF"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "text": "Mục tiêu",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[0,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Mục tiêu",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Mục tiêu",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": true,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "FFFFFF"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "text": "Học viên (Student)",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[1,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Học viên (Student)",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Học viên (Student)",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "text": "Người đăng ký, mua và học các khóa học trực tuyến trên hệ thống",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[1,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Người đăng ký, mua và học các khóa học trực tuyến trên hệ thống",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Người đăng ký, mua và học các khóa học trực tuyến trên hệ thống",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "text": "Tìm kiếm, mua và học khóa học dễ dàng; theo dõi tiến độ học tập",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[1,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Tìm kiếm, mua và học khóa học dễ dàng; theo dõi tiến độ học tập",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Tìm kiếm, mua và học khóa học dễ dàng; theo dõi tiến độ học tập",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "text": "Giảng viên (Instructor)",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[2,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Giảng viên (Instructor)",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Giảng viên (Instructor)",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "text": "Người tạo, quản lý nội dung khóa học và theo dõi học viên",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[2,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Người tạo, quản lý nội dung khóa học và theo dõi học viên",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Người tạo, quản lý nội dung khóa học và theo dõi học viên",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "text": "Xuất bản khóa học chất lượng, theo dõi doanh thu và đánh giá của học viên",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[2,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Xuất bản khóa học chất lượng, theo dõi doanh thu và đánh giá của học viên",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Xuất bản khóa học chất lượng, theo dõi doanh thu và đánh giá của học viên",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 0,
+          "text": "Quản trị viên (Admin)",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[3,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Quản trị viên (Admin)",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Quản trị viên (Admin)",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "text": "Người quản lý vận hành toàn bộ hệ thống",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[3,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Người quản lý vận hành toàn bộ hệ thống",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Người quản lý vận hành toàn bộ hệ thống",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "text": "Kiểm soát người dùng, khóa học, đơn hàng, danh mục và nội dung vi phạm",
+          "paragraphs": [
+            {
+              "part": "table[0].cell[3,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Kiểm soát người dùng, khóa học, đơn hàng, danh mục và nội dung vi phạm",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Kiểm soát người dùng, khóa học, đơn hàng, danh mục và nội dung vi phạm",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "style": null,
+      "rows": 14,
+      "cols": 2,
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "text": "Layer",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[0,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Layer",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Layer",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": true,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "FFFFFF"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "text": "Technology",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[0,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Technology",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Technology",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": true,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "FFFFFF"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "text": "Backend Framework",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[1,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Backend Framework",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Backend Framework",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "text": "Laravel 12",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[1,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Laravel 12",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Laravel 12",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "text": "Frontend / UI tương tác",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[2,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Frontend / UI tương tác",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Frontend / UI tương tác",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "text": "Blade + Livewire",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[2,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Blade + Livewire",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Blade + Livewire",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 0,
+          "text": "CSS Framework",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[3,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "CSS Framework",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "CSS Framework",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "text": "Tailwind CSS + daisyUI",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[3,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Tailwind CSS + daisyUI",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Tailwind CSS + daisyUI",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "col": 0,
+          "text": "Database",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[4,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Database",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Database",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "text": "MySQL",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[4,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "MySQL",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "MySQL",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "col": 0,
+          "text": "ORM",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[5,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "ORM",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "ORM",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "text": "Laravel Eloquent ORM",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[5,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Laravel Eloquent ORM",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Laravel Eloquent ORM",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "col": 0,
+          "text": "Authentication / Authorization",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[6,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Authentication / Authorization",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Authentication / Authorization",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "col": 1,
+          "text": "Laravel Fortify / Auth + Laravel Gates & Policies",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[6,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Laravel Fortify / Auth + Laravel Gates & Policies",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Laravel Fortify / Auth + Laravel Gates & Policies",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "col": 0,
+          "text": "Lưu trữ file (video/PDF/ảnh)",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[7,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Lưu trữ file (video/PDF/ảnh)",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Lưu trữ file (video/PDF/ảnh)",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "col": 1,
+          "text": "AWS S3",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[7,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "AWS S3",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "AWS S3",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "col": 0,
+          "text": "Thanh toán",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[8,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Thanh toán",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Thanh toán",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "col": 1,
+          "text": "MoMo Sandbox API",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[8,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "MoMo Sandbox API",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "MoMo Sandbox API",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 9,
+          "col": 0,
+          "text": "Container",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[9,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Container",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Container",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 9,
+          "col": 1,
+          "text": "Docker / Docker Compose",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[9,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Docker / Docker Compose",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Docker / Docker Compose",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 10,
+          "col": 0,
+          "text": "CI/CD",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[10,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "CI/CD",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "CI/CD",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 10,
+          "col": 1,
+          "text": "GitHub Actions",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[10,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "GitHub Actions",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "GitHub Actions",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 11,
+          "col": 0,
+          "text": "Triển khai (Deployment)",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[11,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Triển khai (Deployment)",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Triển khai (Deployment)",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 11,
+          "col": 1,
+          "text": "Railway",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[11,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Railway",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Railway",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 12,
+          "col": 0,
+          "text": "Quản lý mã nguồn",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[12,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Quản lý mã nguồn",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Quản lý mã nguồn",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 12,
+          "col": 1,
+          "text": "Git / GitHub",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[12,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Git / GitHub",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Git / GitHub",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 13,
+          "col": 0,
+          "text": "Tools",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[13,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Tools",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Tools",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 13,
+          "col": 1,
+          "text": "Postman, Composer, NPM",
+          "paragraphs": [
+            {
+              "part": "table[1].cell[13,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Postman, Composer, NPM",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Postman, Composer, NPM",
+                  "font": null,
+                  "size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "style": null,
+      "rows": 9,
+      "cols": 4,
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "text": "Sprint",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[0,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Sprint",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Sprint",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": true,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "FFFFFF"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "text": "Tuần",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[0,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "Tuần",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Tuần",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": true,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "FFFFFF"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "text": "Epic / Công việc chính",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[0,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Epic / Công việc chính",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Epic / Công việc chính",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": true,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "FFFFFF"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "text": "Nội dung tiêu biểu",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[0,3]",
+              "index": 0,
+              "style": "normal",
+              "text": "Nội dung tiêu biểu",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Nội dung tiêu biểu",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": true,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "FFFFFF"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "text": "Sprint 1",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[1,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Sprint 1",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Sprint 1",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "text": "1–2",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[1,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "1–2",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "1–2",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "text": "Tài liệu & Thiết kế",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[1,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Tài liệu & Thiết kế",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Tài liệu & Thiết kế",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "text": "Phân tích yêu cầu chi tiết, thiết kế CSDL, sơ đồ UML (Use Case, Class Diagram, ERD), hoàn thiện Project Proposal & kế hoạch sprint.",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[1,3]",
+              "index": 0,
+              "style": "normal",
+              "text": "Phân tích yêu cầu chi tiết, thiết kế CSDL, sơ đồ UML (Use Case, Class Diagram, ERD), hoàn thiện Project Proposal & kế hoạch sprint.",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Phân tích yêu cầu chi tiết, thiết kế CSDL, sơ đồ UML (Use Case, Class Diagram, ERD), hoàn thiện Project Proposal & kế hoạch sprint.",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "text": "Sprint 2",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[2,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Sprint 2",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Sprint 2",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "text": "3–4",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[2,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "3–4",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "3–4",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "text": "Setup hạ tầng + Epic Auth",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[2,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Setup hạ tầng + Epic Auth",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Setup hạ tầng + Epic Auth",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "text": "Laravel/MySQL/Docker/CI-CD, deploy thử Railway; CRUD Category cơ bản; đăng ký, đăng nhập (role-based), đăng xuất, đổi/quên mật khẩu, cập nhật hồ sơ & avatar (S3).",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[2,3]",
+              "index": 0,
+              "style": "normal",
+              "text": "Laravel/MySQL/Docker/CI-CD, deploy thử Railway; CRUD Category cơ bản; đăng ký, đăng nhập (role-based), đăng xuất, đổi/quên mật khẩu, cập nhật hồ sơ & avatar (S3).",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Laravel/MySQL/Docker/CI-CD, deploy thử Railway; CRUD Category cơ bản; đăng ký, đăng nhập (role-based), đăng xuất, đổi/quên mật khẩu, cập nhật hồ sơ & avatar (S3).",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 0,
+          "text": "Sprint 3",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[3,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Sprint 3",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Sprint 3",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "text": "5–6",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[3,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "5–6",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "5–6",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "text": "Epic Reviews + Epic Discovery + Epic Payments (phần 1)",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[3,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Epic Reviews + Epic Discovery + Epic Payments (phần 1)",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Epic Reviews + Epic Discovery + Epic Payments (phần 1)",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "text": "Xem/viết/sửa/xóa review, chấm điểm khóa học; trang chủ, danh sách/tìm kiếm/lọc khóa học, chi tiết khóa học, curriculum, thông tin giảng viên; mua khóa học, tích hợp MoMo Sandbox, trạng thái & lịch sử thanh toán.",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[3,3]",
+              "index": 0,
+              "style": "normal",
+              "text": "Xem/viết/sửa/xóa review, chấm điểm khóa học; trang chủ, danh sách/tìm kiếm/lọc khóa học, chi tiết khóa học, curriculum, thông tin giảng viên; mua khóa học, tích hợp MoMo Sandbox, trạng thái & lịch sử thanh toán.",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Xem/viết/sửa/xóa review, chấm điểm khóa học; trang chủ, danh sách/tìm kiếm/lọc khóa học, chi tiết khóa học, curriculum, thông tin giảng viên; mua khóa học, tích hợp MoMo Sandbox, trạng thái & lịch sử thanh toán.",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "col": 0,
+          "text": "Sprint 4",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[4,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Sprint 4",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Sprint 4",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "text": "7–8",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[4,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "7–8",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "7–8",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "text": "Epic Instructor Insights + Epic Authoring (phần 1) + Epic Admin (phần 1)",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[4,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Epic Instructor Insights + Epic Authoring (phần 1) + Epic Admin (phần 1)",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Epic Instructor Insights + Epic Authoring (phần 1) + Epic Admin (phần 1)",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "text": "Dashboard/thống kê giảng viên (học viên, doanh thu, review); tạo/chỉnh sửa khóa học, upload thumbnail, thiết lập giá, category, mô tả; quản lý tài khoản học viên (xem, tìm kiếm, khóa/mở khóa, đổi role).",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[4,3]",
+              "index": 0,
+              "style": "normal",
+              "text": "Dashboard/thống kê giảng viên (học viên, doanh thu, review); tạo/chỉnh sửa khóa học, upload thumbnail, thiết lập giá, category, mô tả; quản lý tài khoản học viên (xem, tìm kiếm, khóa/mở khóa, đổi role).",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Dashboard/thống kê giảng viên (học viên, doanh thu, review); tạo/chỉnh sửa khóa học, upload thumbnail, thiết lập giá, category, mô tả; quản lý tài khoản học viên (xem, tìm kiếm, khóa/mở khóa, đổi role).",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "col": 0,
+          "text": "Sprint 5",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[5,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Sprint 5",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Sprint 5",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "text": "9–10",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[5,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "9–10",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "9–10",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "text": "Epic Authoring (phần 2) + Epic Admin (phần 2)",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[5,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Epic Authoring (phần 2) + Epic Admin (phần 2)",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Epic Authoring (phần 2) + Epic Admin (phần 2)",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "text": "Tạo/sửa/xóa/sắp xếp section & lesson (kéo-thả); quản lý tài khoản giảng viên (khóa/mở khóa/xóa) và hoàn thiện quản lý Category.",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[5,3]",
+              "index": 0,
+              "style": "normal",
+              "text": "Tạo/sửa/xóa/sắp xếp section & lesson (kéo-thả); quản lý tài khoản giảng viên (khóa/mở khóa/xóa) và hoàn thiện quản lý Category.",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Tạo/sửa/xóa/sắp xếp section & lesson (kéo-thả); quản lý tài khoản giảng viên (khóa/mở khóa/xóa) và hoàn thiện quản lý Category.",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "col": 0,
+          "text": "Sprint 6",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[6,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Sprint 6",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Sprint 6",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "col": 1,
+          "text": "11–12",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[6,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "11–12",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "11–12",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "col": 2,
+          "text": "Epic Authoring (phần 3) + Epic Admin (phần 3)",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[6,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Epic Authoring (phần 3) + Epic Admin (phần 3)",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Epic Authoring (phần 3) + Epic Admin (phần 3)",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "col": 3,
+          "text": "Upload video/PDF bài giảng (S3), nhập nội dung & thời lượng lesson, lưu Draft/Submit/Publish/Unpublish khóa học; quản trị viên xem/tìm kiếm/lọc/sửa/xóa toàn bộ khóa học.",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[6,3]",
+              "index": 0,
+              "style": "normal",
+              "text": "Upload video/PDF bài giảng (S3), nhập nội dung & thời lượng lesson, lưu Draft/Submit/Publish/Unpublish khóa học; quản trị viên xem/tìm kiếm/lọc/sửa/xóa toàn bộ khóa học.",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Upload video/PDF bài giảng (S3), nhập nội dung & thời lượng lesson, lưu Draft/Submit/Publish/Unpublish khóa học; quản trị viên xem/tìm kiếm/lọc/sửa/xóa toàn bộ khóa học.",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "col": 0,
+          "text": "Sprint 7",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[7,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Sprint 7",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Sprint 7",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "col": 1,
+          "text": "13–14",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[7,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "13–14",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "13–14",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "col": 2,
+          "text": "Epic Learning + Epic Admin (phần 4) + Epic Payments (phần 2)",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[7,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Epic Learning + Epic Admin (phần 4) + Epic Payments (phần 2)",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Epic Learning + Epic Admin (phần 4) + Epic Payments (phần 2)",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "col": 3,
+          "text": "Truy cập & phát video streaming, xem nội dung bài học, tải PDF, đánh dấu hoàn thành, tính % tiến độ, Continue Learning, My Courses; duyệt/từ chối/publish/unpublish khóa học, kiểm duyệt & xóa review vi phạm, quản lý report review; theo dõi & xem chi tiết đơn hàng, trạng thái Payment MoMo.",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[7,3]",
+              "index": 0,
+              "style": "normal",
+              "text": "Truy cập & phát video streaming, xem nội dung bài học, tải PDF, đánh dấu hoàn thành, tính % tiến độ, Continue Learning, My Courses; duyệt/từ chối/publish/unpublish khóa học, kiểm duyệt & xóa review vi phạm, quản lý report review; theo dõi & xem chi tiết đơn hàng, trạng thái Payment MoMo.",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Truy cập & phát video streaming, xem nội dung bài học, tải PDF, đánh dấu hoàn thành, tính % tiến độ, Continue Learning, My Courses; duyệt/từ chối/publish/unpublish khóa học, kiểm duyệt & xóa review vi phạm, quản lý report review; theo dõi & xem chi tiết đơn hàng, trạng thái Payment MoMo.",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "col": 0,
+          "text": "Sprint 8",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[8,0]",
+              "index": 0,
+              "style": "normal",
+              "text": "Sprint 8",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Sprint 8",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "col": 1,
+          "text": "15–16",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[8,1]",
+              "index": 0,
+              "style": "normal",
+              "text": "15–16",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "15–16",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "col": 2,
+          "text": "Epic Payments (phần 3) + Epic Admin (phần 5 – Analytics) + Tích hợp & hoàn thiện",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[8,2]",
+              "index": 0,
+              "style": "normal",
+              "text": "Epic Payments (phần 3) + Epic Admin (phần 5 – Analytics) + Tích hợp & hoàn thiện",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Epic Payments (phần 3) + Epic Admin (phần 5 – Analytics) + Tích hợp & hoàn thiện",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "col": 3,
+          "text": "Quản lý enrollment, xem tiến độ học viên; Admin Dashboard & thống kê hệ thống (user, course, order, doanh thu, tăng trưởng, review); test tích hợp toàn bộ luồng chính; hoàn thiện 7 NFR (hiệu năng, bảo mật, khả năng mở rộng, CI/CD, bảo trì, responsive, độ tin cậy thanh toán MoMo); sửa bug tổng hợp, deploy bản chính thức & demo.",
+          "paragraphs": [
+            {
+              "part": "table[2].cell[8,3]",
+              "index": 0,
+              "style": "normal",
+              "text": "Quản lý enrollment, xem tiến độ học viên; Admin Dashboard & thống kê hệ thống (user, course, order, doanh thu, tăng trưởng, review); test tích hợp toàn bộ luồng chính; hoàn thiện 7 NFR (hiệu năng, bảo mật, khả năng mở rộng, CI/CD, bảo trì, responsive, độ tin cậy thanh toán MoMo); sửa bug tổng hợp, deploy bản chính thức & demo.",
+              "alignment": "None",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "line_spacing": "None",
+              "left_indent_in": null,
+              "first_line_indent_in": null,
+              "keep_with_next": null,
+              "page_break_before": null,
+              "runs": [
+                {
+                  "text": "Quản lý enrollment, xem tiến độ học viên; Admin Dashboard & thống kê hệ thống (user, course, order, doanh thu, tăng trưởng, review); test tích hợp toàn bộ luồng chính; hoàn thiện 7 NFR (hiệu năng, bảo mật, khả năng mở rộng, CI/CD, bảo trì, responsive, độ tin cậy thanh toán MoMo); sửa bug tổng hợp, deploy bản chính thức & demo.",
+                  "font": null,
+                  "size_pt": 8.0,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": "000000"
+                },
+                {
+                  "text": "",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": "None",
+                  "color": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "headers": [
+    {
+      "part": "header[0]",
+      "index": 0,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": []
+    }
+  ],
+  "footers": [
+    {
+      "part": "footer[0]",
+      "index": 0,
+      "style": "normal",
+      "text": "",
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_in": null,
+      "first_line_indent_in": null,
+      "keep_with_next": null,
+      "page_break_before": null,
+      "runs": []
+    }
+  ],
+  "styles": [
+    {
+      "name": "normal",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "color": null,
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None"
+    },
+    {
+      "name": "Heading 1",
+      "font": "Times New Roman",
+      "size_pt": 16.0,
+      "bold": false,
+      "italic": false,
+      "color": "2E74B5",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "1.0"
+    },
+    {
+      "name": "Heading 2",
+      "font": "Times New Roman",
+      "size_pt": 13.0,
+      "bold": false,
+      "italic": false,
+      "color": "2E74B5",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "1.0"
+    },
+    {
+      "name": "Heading 3",
+      "font": "Times New Roman",
+      "size_pt": 12.0,
+      "bold": false,
+      "italic": false,
+      "color": "1F4D78",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "1.0"
+    },
+    {
+      "name": "Heading 4",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": false,
+      "italic": true,
+      "color": "2E74B5",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "1.0"
+    },
+    {
+      "name": "Heading 5",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": false,
+      "italic": false,
+      "color": "2E74B5",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "1.0"
+    },
+    {
+      "name": "Heading 6",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": false,
+      "italic": false,
+      "color": "1F4D78",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "1.0"
+    },
+    {
+      "name": "Title",
+      "font": "Times New Roman",
+      "size_pt": 28.0,
+      "bold": false,
+      "italic": false,
+      "color": "000000",
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "1.0"
+    },
+    {
+      "name": "Strong1",
+      "font": null,
+      "size_pt": null,
+      "bold": true,
+      "italic": null,
+      "color": null,
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None"
+    },
+    {
+      "name": "List Paragraph",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "color": null,
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None"
+    },
+    {
+      "name": "footnote text",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "color": null,
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None"
+    },
+    {
+      "name": "endnote text",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "color": null,
+      "alignment": "None",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None"
+    },
+    {
+      "name": "Subtitle",
+      "font": "Georgia",
+      "size_pt": 24.0,
+      "bold": null,
+      "italic": true,
+      "color": "666666",
+      "alignment": "None",
+      "space_before_pt": 18.0,
+      "space_after_pt": 4.0,
+      "line_spacing": "None"
+    }
+  ],
+  "package": [
+    {
+      "path": "word/numbering.xml",
+      "size": 11817,
+      "sha256": "d39b5eb454a0517b23de3668ecc34697c14b45481733e6ee50f01839db1332eb"
+    },
+    {
+      "path": "word/settings.xml",
+      "size": 2152,
+      "sha256": "26f2853fde05b88d4b0a9da0bb016d56a896901f60c9272dddf33c3f3fa61e4a"
+    },
+    {
+      "path": "word/fontTable.xml",
+      "size": 2018,
+      "sha256": "b8363927d9c43005c77bd901b84738fd44aa245bd222bd9c37e6c0befeea58f1"
+    },
+    {
+      "path": "word/_rels/fontTable.xml.rels",
+      "size": 449,
+      "sha256": "6f500acf3de0bcc672d01923dda818ab2675a5892bdf740eed3db4fc8194d6ef"
+    },
+    {
+      "path": "word/styles.xml",
+      "size": 13754,
+      "sha256": "ae1d9cb47d339255df829d398889aec34d460498a6dea1a62a97c54e5bd73f38"
+    },
+    {
+      "path": "customXML/itemProps1.xml",
+      "size": 404,
+      "sha256": "fc2e321bb5ca54d5f2b99b99f91d681d004417098918a318be88fe525218c9a3"
+    },
+    {
+      "path": "customXML/item1.xml",
+      "size": 485,
+      "sha256": "ce99be0ac5f6229ac6c681e91b61d0e69f1500e88c56df4e248c07c67353f3bb"
+    },
+    {
+      "path": "customXML/_rels/item1.xml.rels",
+      "size": 295,
+      "sha256": "26ac718f80df621ee703e3c0f143a63034967c5fe65fbfdcefbf96419235355e"
+    },
+    {
+      "path": "docProps/core.xml",
+      "size": 478,
+      "sha256": "8391efde6043ca36658a111bf42bf882c16435b16d9d63165ded7ef173cbbd86"
+    },
+    {
+      "path": "word/document.xml",
+      "size": 153722,
+      "sha256": "d24d9ec5077a901a3ceea0e3c76783c4a3919697a520001a11d58e8867291ffb"
+    },
+    {
+      "path": "word/_rels/document.xml.rels",
+      "size": 954,
+      "sha256": "e7cbff5e3d44202f756edef47e21a1b4899b0b381a0a2bdd04d592736f322796"
+    },
+    {
+      "path": "_rels/.rels",
+      "size": 443,
+      "sha256": "450973054150e155baa20de9ae4d682cf52545a537ed2b84ed78400b7dc15ddc"
+    },
+    {
+      "path": "word/fonts/NotoSansSymbols-regular.ttf",
+      "size": 183620,
+      "sha256": "3c9c40311ae6012f7d3c4a4ff98952b2c7bbc0d4c89a93ba22986ff1f1884af5"
+    },
+    {
+      "path": "word/fonts/NotoSansSymbols-bold.ttf",
+      "size": 183344,
+      "sha256": "afc2a6b7050df884f5deb2618ebbdecb9fa2f163d3ca66ca75f8b069febc6741"
+    },
+    {
+      "path": "word/theme/theme1.xml",
+      "size": 8393,
+      "sha256": "70a70d84494772c1855ec6c2f9a16e0fc6cc41bdb0ce3743563ed943b63e07b8"
+    },
+    {
+      "path": "[Content_Types].xml",
+      "size": 1554,
+      "sha256": "fead819af3e100bf598efbe08a9706ecccbb338597613dae7b42f73a69923327"
+    }
+  ]
+}
